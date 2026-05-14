@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Smart Attendance System</string>
+    <string name="welcome_back">Welcome Back 👋</string>
+    <string name="login_to_continue">Login to continue</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_btn">Login</string>
+    <string name="sign_up_prompt">Don\'t have an account? Sign Up</string>
+    <string name="splash_title">SMART ATTENDANCE</string>
+    <string name="splash_system">SYSTEM</string>
+    <string name="splash_tagline">Secure • Smart • Fast</string>
+    <string name="university_name">FEDERAL URDU UNIVERSITY OF\nARTS, SCIENCE &amp; TECHNOLOGY</string>
+    <string name="university_short">FUUAST</string>
+    <string name="urdu_slogan">تعلیم ♦ تحقیق ♦ ترقی</string>
+    <string name="student_name_label">STUDENT NAME</string>
+    <string name="roll_no_label">ROLL NO</string>
+    <string name="program_label">PROGRAM</string>
+    <string name="dept_label">DEPARTMENT</string>
+    <string name="valid_thru_label">VALID THRU</string>
+    <string name="registrar">REGISTRAR</string>
+    <string name="signature_placeholder">Ahtesham</string>
+    <string name="developed_by">Developed By</string>
+    <string name="developer_name">Ahtesham Saeed</string>
+</resources>
